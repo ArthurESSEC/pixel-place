@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pixel Place (100×100)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Pixel Place</h1>
+    <div class="controls">
+      <label>
+        Color:
+        <input type="color" id="colorPicker" value="#ff0000" />
+      </label>
+      <span id="cooldown">Ready</span>
+      <button id="clearLocal" title="Forget my ID (resets cooldown identity)">Reset ID</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="canvas-wrap">
+      <canvas id="board" width="100" height="100"></canvas>
+    </div>
+    <p class="hint">Click a cell to place a pixel. One pixel every 10 seconds.</p>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
